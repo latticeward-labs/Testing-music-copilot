@@ -70,7 +70,7 @@ jobs:
       - name: Stage APK
         run: |
           mkdir -p release
-          cp tinyasrprobe/build/outputs/apk/debug/tinyasrprobe-debug.apk release/TinyASR-English-ARM64.apk
+          cp tinyasrprobe/build/outputs/apk/debug/*-debug.apk release/TinyASR-English-ARM64.apk
       - uses: actions/upload-artifact@v4
         with:
           name: TinyASR-English-APK
